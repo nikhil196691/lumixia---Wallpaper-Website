@@ -1,0 +1,6 @@
+{
+  "name": "Wallora",
+  "description": "Wallpapers for Every Mood. Browse, search, preview, and download curated high-resolution desktop and mobile wallpapers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
